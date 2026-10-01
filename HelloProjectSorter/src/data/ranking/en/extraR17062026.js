@@ -56,15 +56,15 @@ dataSet[dataSetVersion].characterData = [
 
     { name: "Nishida Shiori", img: "BYNDS01.jpg", color: "#FF33A3", opts: { group: ["beyond"] } }, // hot pink
     { name: "Eguchi Saya", img: "BYNDS02.jpg", color: "#FFE433", opts: { group: ["beyond"] } }, // daisy
-    { name: "Maeda Kokoro", img: "BYNDS04.jpg", color: "#00BBFF", opts: { group: ["beyond"] } }, // sea blue
-    { name: "Okamura Minami", img: "BYNDS05.jpg", color: "#FF90CF", opts: { group: ["beyond"] } }, // pink
-    { name: "Kiyono Momohime", img: "BYNDS06.jpg", color: "#FF8C00", opts: { group: ["beyond"] } }, // orange
-    { name: "Hirai Miyo", img: "BYNDS07.jpg", color: "#572A7B", opts: { group: ["beyond"] } }, // purple
-    { name: "Kobayashi Honoka", img: "BYNDS08.jpg", color: "#009900", opts: { group: ["beyond"] } }, // green
-    { name: "Satoyoshi Utano", img: "BYNDS09.jpg", color: "#007FFF", opts: { group: ["beyond"] } },  // medium blue
-    { name: "Kojima Hana", img: "BYNDS10.jpg", color: "#FFFFFF", opts: { group: ["beyond"] } }, // white
-    { name: "Otsubo Mano", img: "BYNDS11.jpg", color: "#9ACD32", opts: { group: ["beyond"] } }, // light green
-    { name: "Sugiyama Yuna", img: "BYNDS12.jpg", color: "#FF2200", opts: { group: ["beyond"] } }, // red
+    { name: "Otsubo Mano", img: "BYNDS03.jpg", color: "#9ACD32", opts: { group: ["beyond"] } }, // light green
+    { name: "Sugiyama Yuna", img: "BYNDS04.jpg", color: "#FF2200", opts: { group: ["beyond"] } }, // red
+    { name: "Maeda Kokoro", img: "BYNDS05.jpg", color: "#00BBFF", opts: { group: ["beyond"] } }, // sea blue
+    { name: "Okamura Minami", img: "BYNDS06.jpg", color: "#FF90CF", opts: { group: ["beyond"] } }, // pink
+    { name: "Kiyono Momohime", img: "BYNDS07.jpg", color: "#FF8C00", opts: { group: ["beyond"] } }, // orange
+    { name: "Kojima Hana", img: "BYNDS08.jpg", color: "#FFFFFF", opts: { group: ["beyond"] } }, // white
+    { name: "Hirai Miyo", img: "BYNDS09.jpg", color: "#572A7B", opts: { group: ["beyond"] } }, // purple
+    { name: "Kobayashi Honoka", img: "BYNDS10.jpg", color: "#009900", opts: { group: ["beyond"] } }, // green
+    { name: "Satoyoshi Utano", img: "BYNDS11.jpg", color: "#007FFF", opts: { group: ["beyond"] } },  // medium blue
 
     { name: "Tanimoto Ami", img: "TBKFTR01.jpg", color: "#9674EF", opts: { group: ["tsubaki"] } }, // light purple
     { name: "Ono Mizuho", img: "TBKFTR02.jpg", color: "#00A59E", opts: { group: ["tsubaki"] } }, // emerald green

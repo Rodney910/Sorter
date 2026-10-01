@@ -54,15 +54,15 @@ dataSet[dataSetVersion].characterData = [
 
     { name: "西田汐里", img: "BYNDS01.jpg", color: "#FF33A3", opts: { group: ["beyond"] } }, // hot pink
     { name: "江口紗耶", img: "BYNDS02.jpg", color: "#FFE433", opts: { group: ["beyond"] } }, // daisy
-    { name: "前田こころ", img: "BYNDS04.jpg", color: "#00BBFF", opts: { group: ["beyond"] } }, // sea blue
-    { name: "岡村美波", img: "BYNDS05.jpg", color: "#FF90CF", opts: { group: ["beyond"] } }, // pink
-    { name: "清野桃々姫", img: "BYNDS06.jpg", color: "#FF8C00", opts: { group: ["beyond"] } }, // orange
-    { name: "平井美葉", img: "BYNDS07.jpg", color: "#572A7B", opts: { group: ["beyond"] } }, // purple
-    { name: "小林萌花", img: "BYNDS08.jpg", color: "#009900", opts: { group: ["beyond"] } }, // green
-    { name: "里吉うたの", img: "BYNDS09.jpg", color: "#007FFF", opts: { group: ["beyond"] } },  // medium blue
-    { name: "小島はな", img: "BYNDS10.jpg", color: "#FFFFFF", opts: { group: ["beyond"] } }, // white
-    { name: "大坪茉乃", img: "BYNDS11.jpg", color: "#9ACD32", opts: { group: ["beyond"] } }, // light green
-    { name: "杉山結菜", img: "BYNDS12.jpg", color: "#FF2200", opts: { group: ["beyond"] } }, // red
+    { name: "大坪茉乃", img: "BYNDS03.jpg", color: "#9ACD32", opts: { group: ["beyond"] } }, // light green
+    { name: "杉山結菜", img: "BYNDS04.jpg", color: "#FF2200", opts: { group: ["beyond"] } }, // red
+    { name: "前田こころ", img: "BYNDS05.jpg", color: "#00BBFF", opts: { group: ["beyond"] } }, // sea blue
+    { name: "岡村美波", img: "BYNDS06.jpg", color: "#FF90CF", opts: { group: ["beyond"] } }, // pink
+    { name: "清野桃々姫", img: "BYNDS07.jpg", color: "#FF8C00", opts: { group: ["beyond"] } }, // orange
+    { name: "小島はな", img: "BYNDS08.jpg", color: "#FFFFFF", opts: { group: ["beyond"] } }, // white
+    { name: "平井美葉", img: "BYNDS09.jpg", color: "#572A7B", opts: { group: ["beyond"] } }, // purple
+    { name: "小林萌花", img: "BYNDS10.jpg", color: "#009900", opts: { group: ["beyond"] } }, // green
+    { name: "里吉うたの", img: "BYNDS11.jpg", color: "#007FFF", opts: { group: ["beyond"] } },  // medium blue
 
     { name: "谷本安美", img: "TBKFTR01.jpg", color: "#9674EF", opts: { group: ["tsubaki"] } }, // light purple
     { name: "小野瑞歩", img: "TBKFTR02.jpg", color: "#00A59E", opts: { group: ["tsubaki"] } }, // emerald green
