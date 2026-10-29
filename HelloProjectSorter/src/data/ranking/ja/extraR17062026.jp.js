@@ -69,14 +69,13 @@ dataSet[dataSetVersion].characterData = [
     { name: "谷本安美", img: "TBKFTR01.jpg", color: "#9674EF", opts: { group: ["tsubaki"] } }, // light purple
     { name: "小野瑞歩", img: "TBKFTR02.jpg", color: "#00A59E", opts: { group: ["tsubaki"] } }, // emerald green
     { name: "小野田紗栞", img: "TBKFTR03.jpg", color: "#FF90CF", opts: { group: ["tsubaki"] } }, // peach (pink)
-    { name: "秋山眞緒", img: "TBKFTR04.jpg", color: "#FF4D4D", opts: { group: ["tsubaki"] } }, // light red
-    { name: "河西結心", img: "TBKFTR05.jpg", color: "#572A7B", opts: { group: ["tsubaki"] } }, // purple
-    { name: "福田真琳", img: "TBKFTR06.jpg", color: "#0000FF", opts: { group: ["tsubaki"] } }, // royal blue
-    { name: "豫風瑠乃", img: "TBKFTR07.jpg", color: "#F9C926", opts: { group: ["tsubaki"] } }, // mustard
-    { name: "石井泉羽", img: "TBKFTR08.jpg", color: "#FFFFFF", opts: { group: ["tsubaki"] } }, // white
-    { name: "村田結生", img: "TBKFTR09.jpg", color: "#FAAFBE", opts: { group: ["tsubaki"] } }, // light pink
-    { name: "土居楓奏", img: "TBKFTR10.jpg", color: "#3EB235", opts: { group: ["tsubaki"] } },  // bright green
-    { name: "西村乙輝", img: "TBKFTR11.jpg", color: "#FFFF00", opts: { group: ["tsubaki"] } }, //yellow
+    { name: "河西結心", img: "TBKFTR04.jpg", color: "#572A7B", opts: { group: ["tsubaki"] } }, // purple
+    { name: "福田真琳", img: "TBKFTR05.jpg", color: "#0000FF", opts: { group: ["tsubaki"] } }, // royal blue
+    { name: "豫風瑠乃", img: "TBKFTR06.jpg", color: "#F9C926", opts: { group: ["tsubaki"] } }, // mustard
+    { name: "石井泉羽", img: "TBKFTR07.jpg", color: "#FFFFFF", opts: { group: ["tsubaki"] } }, // white
+    { name: "村田結生", img: "TBKFTR08.jpg", color: "#FAAFBE", opts: { group: ["tsubaki"] } }, // light pink
+    { name: "土居楓奏", img: "TBKFTR09.jpg", color: "#3EB235", opts: { group: ["tsubaki"] } },  // bright green
+    { name: "西村乙輝", img: "TBKFTR10.jpg", color: "#FFFF00", opts: { group: ["tsubaki"] } }, //yellow
 
     { name: "段原瑠々", img: "JCJC01.jpg", color: "#FF8C00", opts: { group: ["juice"] } }, // orange
     { name: "井上玲音", img: "JCJC02.jpg", color: "#FFFFFF", opts: { group: ["juice", "kobushi"] } }, // white
@@ -236,6 +235,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "岸本ゆめの", img: "TBKFTROG04.jpg", color: "#FFFF00", opts: { group: ["tsubakiog"] } }, // yellow
     { name: "浅倉樹々", img: "TBKFTROG05.jpg", color: "#FAAFBE", opts: { group: ["tsubakiog"] } },  // light pink
     { name: "八木栞", img: "TBKFTROG06.jpg", color: "#FF8C00", opts: { group: ["tsubakiog"] } }, // orange
+    { name: "秋山眞緒", img: "TBKFTROG07.jpg", color: "#FF4D4D", opts: { group: ["tsubakiog"] } }, // light red
 
     { name: "一岡怜奈", img: "BYNDSOG01.jpg", color: "#66CCFF", opts: { group: ["beyondog"] } }, // light blue
     { name: "高瀬くるみ", img: "BYNDSOG02.jpg", color: "#02CCBD", opts: { group: ["beyondog"] } }, // mint green

@@ -69,14 +69,13 @@ dataSet[dataSetVersion].characterData = [
     { name: "Tanimoto Ami", img: "TBKFTR01.jpg", color: "#9674EF", opts: { group: ["tsubaki"] } }, // light purple
     { name: "Ono Mizuho", img: "TBKFTR02.jpg", color: "#00A59E", opts: { group: ["tsubaki"] } }, // emerald green
     { name: "Onoda Saori", img: "TBKFTR03.jpg", color: "#FF90CF", opts: { group: ["tsubaki"] } }, // peach (pink)
-    { name: "Akiyama Mao", img: "TBKFTR04.jpg", color: "#FF4D4D", opts: { group: ["tsubaki"] } }, // light red
-    { name: "Kasai Yuumi", img: "TBKFTR05.jpg", color: "#572A7B", opts: { group: ["tsubaki"] } }, // purple
-    { name: "Fukuda Marine", img: "TBKFTR06.jpg", color: "#0000FF", opts: { group: ["tsubaki"] } }, // royal blue
-    { name: "Yofu Runo", img: "TBKFTR07.jpg", color: "#F9C926", opts: { group: ["tsubaki"] } }, // mustard
-    { name: "Ishii Mihane", img: "TBKFTR08.jpg", color: "#FFFFFF", opts: { group: ["tsubaki"] } }, // white
-    { name: "Murata Yuu", img: "TBKFTR09.jpg", color: "#FAAFBE", opts: { group: ["tsubaki"] } }, // light pink
-    { name: "Doi Fuka", img: "TBKFTR10.jpg", color: "#3EB235", opts: { group: ["tsubaki"] } },  // bright green
-    { name: "Nishimura Itsuki", img: "TBKFTR11.jpg", color: "#FFFF00", opts: { group: ["tsubaki"] } }, //yellow
+    { name: "Kasai Yuumi", img: "TBKFTR04.jpg", color: "#572A7B", opts: { group: ["tsubaki"] } }, // purple
+    { name: "Fukuda Marine", img: "TBKFTR05.jpg", color: "#0000FF", opts: { group: ["tsubaki"] } }, // royal blue
+    { name: "Yofu Runo", img: "TBKFTR06.jpg", color: "#F9C926", opts: { group: ["tsubaki"] } }, // mustard
+    { name: "Ishii Mihane", img: "TBKFTR07.jpg", color: "#FFFFFF", opts: { group: ["tsubaki"] } }, // white
+    { name: "Murata Yuu", img: "TBKFTR08.jpg", color: "#FAAFBE", opts: { group: ["tsubaki"] } }, // light pink
+    { name: "Doi Fuka", img: "TBKFTR09.jpg", color: "#3EB235", opts: { group: ["tsubaki"] } },  // bright green
+    { name: "Nishimura Itsuki", img: "TBKFTR10.jpg", color: "#FFFF00", opts: { group: ["tsubaki"] } }, //yellow
 
     { name: "Dambara Ruru", img: "JCJC01.jpg", color: "#FF8C00", opts: { group: ["juice"] } }, // orange
     { name: "Inoue Rei", img: "JCJC02.jpg", color: "#FFFFFF", opts: { group: ["juice", "kobushi"] } }, // white
@@ -236,6 +235,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "Kishimoto Yumeno", img: "TBKFTROG04.jpg", color: "#FFFF00", opts: { group: ["tsubakiog"] } }, // yellow
     { name: "Asakura Kiki", img: "TBKFTROG05.jpg", color: "#FAAFBE", opts: { group: ["tsubakiog"] } },  // light pink
     { name: "Yagi Shiori", img: "TBKFTROG06.jpg", color: "#FF8C00", opts: { group: ["tsubakiog"] } }, // orange
+    { name: "Akiyama Mao", img: "TBKFTROG07.jpg", color: "#FF4D4D", opts: { group: ["tsubakiog"] } }, // light red
 
     { name: "Ichioka Reina", img: "BYNDSOG01.jpg", color: "#66CCFF", opts: { group: ["beyondog"] } }, // light blue
     { name: "Takase Kurumi", img: "BYNDSOG02.jpg", color: "#02CCBD", opts: { group: ["beyondog"] } }, // mint green
