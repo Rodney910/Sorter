@@ -96,6 +96,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Shimoitani Yukiho", img: "ANGM07.jpg", color: "#FF33A3", opts: { group: ["angerme"] } }, // hot pink
     { name: "Goto Hana", img: "ANGM08.jpg", color: "#00BBFF", opts: { group: ["angerme"] } },  // sea blue
     { name: "Nagano Momoha", img: "ANGM09.jpg", color: "#FFFF00", opts: { group: ["angerme"] } }, //yellow
+    { name: "Hikari Yoshida", img: "ANGM10.jpg", color: "#0000FF", opts: { group: ["angerme"] } }, //blue
+    { name: "Aoi Sakamoto", img: "ANGM11.jpg", color: "#572A7B", opts: { group: ["angerme"] } }, //purple
 
     { name: "Nonaka Miki", img: "MNMSM2601.jpg", color: "#572A7B", opts: { group: ["momusu"] } }, // purple
     { name: "Oda Sakura", img: "MNMSM2602.jpg", color: "#B57EDC", opts: { group: ["momusu"] } }, // lavender
@@ -109,9 +111,9 @@ dataSet[dataSetVersion].characterData = [
     { name: "Suzuki Moa", img: "MNMSM2610.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
     { name: "Ishikawa Hanano", img: "MNMSM2611.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
 
-    { name: "Yoshida Hikari", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
+    //{ name: "Yoshida Hikari", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
     { name: "Hattori Rua", img: "KSS02.jpg", color: "", opts: { group: ["kss"] } },
-    { name: "Sakamoto Aoi", img: "KSS03.jpg", color: "", opts: { group: ["kss"] } },
+    //{ name: "Sakamoto Aoi", img: "KSS03.jpg", color: "", opts: { group: ["kss"] } },
     { name: "Aoki Yuna", img: "KSS04.jpg", color: "", opts: { group: ["kss"] } },
     { name: "Nemoto Karin", img: "KSS05.jpg", color: "", opts: { group: ["kss"] } },
     { name: "Miyazaki Riho", img: "KSS06.jpg", color: "", opts: { group: ["kss"] } },

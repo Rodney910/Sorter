@@ -98,6 +98,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "下井谷幸穂", img: "ANGM07.jpg", color: "#FF33A3", opts: { group: ["angerme"] } }, // hot pink
     { name: "後藤花", img: "ANGM08.jpg", color: "#00BBFF", opts: { group: ["angerme"] } },  // sea blue
     { name: "長野桃羽", img: "ANGM09.jpg", color: "#FFFF00", opts: { group: ["angerme"] } }, //yellow
+    { name: "吉田光里", img: "ANGM10.jpg", color: "#0000FF", opts: { group: ["angerme"] } }, //blue
+    { name: "坂本葵花", img: "ANGM11.jpg", color: "#572A7B", opts: { group: ["angerme"] } }, //purple
 
     { name: "野中美希", img: "MNMSM2601.jpg", color: "#572A7B", opts: { group: ["momusu"] } }, // purple
     { name: "小田さくら", img: "MNMSM2602.jpg", color: "#B57EDC", opts: { group: ["momusu"] } }, // lavender
@@ -111,9 +113,9 @@ dataSet[dataSetVersion].characterData = [
     { name: "鈴木もあ", img: "MNMSM2610.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
     { name: "石川華望", img: "MNMSM2611.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
 
-    { name: "吉田光里", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
+    //{ name: "吉田光里", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
     { name: "服部琉愛", img: "KSS02.jpg", color: "", opts: { group: ["kss"] } },
-    { name: "坂本葵花", img: "KSS03.jpg", color: "", opts: { group: ["kss"] } },
+    //{ name: "坂本葵花", img: "KSS03.jpg", color: "", opts: { group: ["kss"] } },
     { name: "青木優奈", img: "KSS04.jpg", color: "", opts: { group: ["kss"] } },
     { name: "根本花凛", img: "KSS05.jpg", color: "", opts: { group: ["kss"] } },
     { name: "宮﨑理帆", img: "KSS06.jpg", color: "", opts: { group: ["kss"] } },

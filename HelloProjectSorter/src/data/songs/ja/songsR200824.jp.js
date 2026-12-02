@@ -42,7 +42,8 @@ dataSet[dataSetVersion].options = [
         img: "",
         sub: [
             { name: "2024", key: "2024", img: "", checked: false },
-            { name: "2025", key: "2025", img: "", checked: false }
+            { name: "2025", key: "2025", img: "", checked: false },
+            { name: "2026", key: "2026", img: "", checked: false }
         ]
     }
 ];
@@ -168,6 +169,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "明るく良い子", img: "MNMSMISA110.jpg", opts: { group: ["momusu"], include: ["aside", "2025"] } },
     { name: "てか HAPPYのHAPPY！", img: "MNMSMISA111.jpg", opts: { group: ["momusu"], include: ["aside", "2025"] } },
     { name: "私のラミンタッチオーネ", img: "MNMSMISA112.jpg", opts: { group: ["momusu"], include: ["aside", "2025"] } },
+    { name: "Lonely...But not Alone", img: "MNMSMISA113.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2026"] } },
+    { name: "YesかNoか私か", img: "MNMSMISA114.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "A MEMORY OF SUMMER '98", img: "MNMSMISA02.jpg", opts: { group: ["momusu"], include: ["bside"] } },
@@ -245,6 +248,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "モーニングみそ汁", img: "MNMSMISA81.jpg", opts: { group: ["momusu"], include: ["bside"] } },
     { name: "Get you!", img: "MNMSMISA81.jpg", opts: { group: ["momusu"], include: ["bside"] } },
     { name: "Y字路の途中", img: "MNMSMISA88.jpg", opts: { group: ["momusu"], include: ["bside"] } },
+    { name: "光の彼方に", img: "MNMSMISA113.jpg", opts: { group: ["momusu"], include: ["bside"], year: ["2026"] } },
 
     //Digital Songs
     { name: "五線譜のたすき", img: "MNMSMDS01.jpg", opts: { group: ["momusu"], include: ["digitalsong"] } },
@@ -505,6 +509,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "悠々閑々 gonna be alright!!", img: "ANGMMS66.jpg", opts: { group: ["angerme"], include: ["aside", "2024"] } },
     { name: "アンドロイドは夢を見るか？", img: "ANGMMS67.jpg", opts: { group: ["angerme"], include: ["aside", "2025"] } },
     { name: "光のうた", img: "ANGMMS68.jpg", opts: { group: ["angerme"], include: ["aside", "2025"] } },
+    { name: "BaBaBa Burning Love !", img: "ANGMMS69.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2026"] } },
+    { name: "愛が愛のままでいられますように", img: "ANGMMS70.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2026"] } },
 
     //Digital songs
     { name: "マナーモード", img: "ANGMDS01.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
@@ -512,6 +518,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "君だけじゃないさ...friends", img: "ANGMDS01.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
     { name: "SHAKA SHAKA TO LOVE", img: "ANGMDS02.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
     { name: "SHAKA SHAKA #2 LOVE カラフルライフ編", img: "ANGMDS03.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
+    { name: "おいないさ、伊勢", img: "ANGMDS04.jpg", opts: { group: ["angerme"], include: ["digitalsong"], year: ["2026"] } },
 
     //B Sides
     { name: "サンキュ!クレームブリュレの友情", img: "ANGMMS01.jpg", opts: { group: ["angerme"], include: ["bside"] } },
@@ -651,6 +658,7 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "Fiesta! Fiesta!", img: "JCJCDS01.jpg", opts: { group: ["juice"], include: ["digitalsong"] } },
+    { name: "華麗なるリベンジャー", img: "JCJCDS02.jpg", opts: { group: ["juice"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -688,6 +696,13 @@ dataSet[dataSetVersion].characterData = [
     { name: "G.O.A.T.", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
     { name: "雨の中の口笛", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
     { name: "プラトニック・プラネット", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
+
+    // 2026
+    { name: "クラクラ☆クライマックス", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album", "digitalsong"], year: ["2026"] } },
+    { name: "結論から言ってちょうだい", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
+    { name: "甘えんな", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album", "digitalsong"], year: ["2026"] } },
+    { name: "BLOODY BULLET", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
+    { name: "ギラめきな！", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
 
     //Best Album Songs
     { name: "ボン・ヴォヤージュ～想いの軌跡～", img: "JCJCBA01.jpg", opts: { group: ["juice"], include: ["album"] } },
@@ -736,6 +751,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "鼓動OK？", img: "TBKFTRMS33.jpg", opts: { group: ["tsubaki"], include: ["aside", "2024"] } },
     { name: "My Days for You", img: "TBKFTRMS34.jpg", opts: { group: ["tsubaki"], include: ["aside", "2025"] } },
     { name: "悲しみがとまらない", img: "TBKFTRMS35.jpg", opts: { group: ["tsubaki"], include: ["aside", "2025"] } },
+    { name: "FireWorks", img: "TBKFTRMS36.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2026"] } },
+    { name: "まっぴらだってば！", img: "TBKFTRMS37.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "もうサイコー！", img: "TBKFTRMS13.jpg", opts: { group: ["tsubaki"], include: ["bside"] } },
@@ -747,6 +764,8 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "シークレットサマー", img: "TBKFTRDS01.jpg", opts: { group: ["tsubaki"], include: ["digitalsong", "2025"] } },
+    { name: "純愛クラッシャー", img: "TBKFTRDS02.jpg", opts: { group: ["tsubaki"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "愛＝運+縁+恩", img: "TBKFTRDS03.jpg", opts: { group: ["tsubaki"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -798,6 +817,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "フックの法則", img: "BYNDSMS13.jpg", opts: { group: ["beyond"], include: ["aside", "2024"] } },
     { name: "Do-Did-Done", img: "BYNDSMS14.jpg", opts: { group: ["beyond"], include: ["aside", "2025"] } },
     { name: "あゝ君に転生", img: "BYNDSMS15.jpg", opts: { group: ["beyond"], include: ["aside", "2025"] } },
+    { name: "笑止千万", img: "BYNDSMS16.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2026"] } },
+    { name: "勝利のセンタク", img: "BYNDSMS17.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "GIRL ZONE", img: "BYNDSMS01.jpg", opts: { group: ["beyond"], include: ["bside"] } },
@@ -814,6 +835,9 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "フレフレ・エブリデイ", img: "BYNDSDS01.jpg", opts: { group: ["beyond"], include: ["digitalsong", "album"] } },
+    { name: "会いにいこう(BEYOOOOONDS Ver.)", img: "BYNDSDS02.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "ハイ！テンション", img: "BYNDSDS03.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "最KOO DE DANCE(BEYO Ver.)", img: "BYNDSDS04.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -866,6 +890,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "友達天体図", img: "OCNMMS10.jpg", opts: { group: ["ocha"], include: ["aside", "2024"] } },
     { name: "女の愛想は武器じゃない", img: "OCNMMS11.jpg", opts: { group: ["ocha"], include: ["aside", "2025"] } },
     { name: "学校では教えてくれないこと", img: "OCNMMS12.jpg", opts: { group: ["ocha"], include: ["aside", "2025"] } },
+    { name: "ダントツで愛して", img: "OCNMMS13.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2026"] } },
+    { name: "また、あなたに恋焦がれているんだ", img: "OCNMMS14.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "デート前夜狂想曲", img: "OCNMMS01.jpg", opts: { group: ["ocha"], include: ["bside"] } },
@@ -875,9 +901,11 @@ dataSet[dataSetVersion].characterData = [
     { name: "ウットーシー！", img: "OCNMMS10.jpg", opts: { group: ["ocha"], include: ["bside", "2024"] } },
     { name: "わかってるっつーの！", img: "OCNMMS11.jpg", opts: { group: ["ocha"], include: ["bside", "2025"] } },
     { name: "黙ってついてこい！", img: "OCNMMS12.jpg", opts: { group: ["ocha"], include: ["bside", "2025"] } },
+    { name: "想定内！", img: "OCNMMS14.jpg", opts: { group: ["ocha"], include: ["bside"], year: ["2026"] } },
 
     //Digital songs
     { name: "ラーメン大好き小泉さんの唄", img: "OCNMDS01.jpg", opts: { group: ["ocha"], include: ["digitalsong"] } },
+    { name: "ライアーライナー", img: "OCNMDS02.jpg", opts: { group: ["ocha"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -901,6 +929,10 @@ dataSet[dataSetVersion].characterData = [
     { name: "ウブとズル", img: "RSCNCMS02.jpg", opts: { group: ["rosy"], include: ["aside", "2025"] } },
     { name: "夏のイナズマ", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["aside", "2025"] } },
     { name: "ガオガオガオ", img: "RSCNCMS04.jpg", opts: { group: ["rosy"], include: ["aside", "2025"] } },
+    { name: "Misery ～愛の天秤～", img: "RSCNCMS05.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "なんとかなるでしょ", img: "RSCNCMS06.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "だって大凶じゃん☆", img: "RSCNCMS07.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "なじられたって泣けない 愛されたって泣けない", img: "RSCNCMS08.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "CHOちょこっとロッケンロール", img: "RSCNCMS01.jpg", opts: { group: ["rosy"], include: ["bside", "2025"] } },
@@ -909,6 +941,12 @@ dataSet[dataSetVersion].characterData = [
     { name: "薔薇より美しい人生", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["bside", "2025"] } },
     { name: "ダイスキだけど付き合えない", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["bside", "2025"] } },
     { name: "女で地球は回ってる", img: "RSCNCMS04.jpg", opts: { group: ["rosy"], include: ["bside", "2025"] } },
+    { name: "記念日未満", img: "RSCNCMS05.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+    { name: "バラ色アンソロジー", img: "RSCNCMS06.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+    { name: "Pi-Pi-Pit-a-pat !", img: "RSCNCMS07.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+
+    //Digital songs
+    { name: "バッターボックスはどこ？", img: "RSCNCDS01.jpg", opts: { group: ["rosy"], include: ["digitalsong"], year: ["2026"] } },
 
     /* °C-ute */
 

@@ -42,7 +42,8 @@ dataSet[dataSetVersion].options = [
         img: "",
         sub: [
             { name: "2024", key: "2024", img: "", checked: false },
-            { name: "2025", key: "2025", img: "", checked: false }
+            { name: "2025", key: "2025", img: "", checked: false },
+            { name: "2026", key: "2026", img: "", checked: false }
         ]
     }
 ];
@@ -168,6 +169,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Akaruku Ii Ko", img: "MNMSMISA110.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2025"] } },
     { name: "Teka HAPPY no HAPPY!", img: "MNMSMISA111.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2025"] } },
     { name: "Watashi no Lamentazione", img: "MNMSMISA112.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2025"] } },
+    { name: "Lonely...But not Alone", img: "MNMSMISA113.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2026"] } },
+    { name: "Yes ka No ka Watashi ka", img: "MNMSMISA114.jpg", opts: { group: ["momusu"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "A MEMORY OF SUMMER '98", img: "MNMSMISA02.jpg", opts: { group: ["momusu"], include: ["bside"] } },
@@ -245,6 +248,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "Morning Misoshiru", img: "MNMSMISA81.jpg", opts: { group: ["momusu"], include: ["bside"] } },
     { name: "Get you!", img: "MNMSMISA81.jpg", opts: { group: ["momusu"], include: ["bside"] } },
     { name: "Y Jiro no Tochuu", img: "MNMSMISA88.jpg", opts: { group: ["momusu"], include: ["bside"] } },
+    { name: "Hikari no Kanata ni", img: "MNMSMISA113.jpg", opts: { group: ["momusu"], include: ["bside"], year: ["2026"] } },
 
     //Digital Songs
     { name: "Gosenfu no Tasuki", img: "MNMSMDS01.jpg", opts: { group: ["momusu"], include: ["digitalsong"] } },
@@ -505,6 +509,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Yuuyuu Kankan gonna be alright!!", img: "ANGMMS66.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2024"] } },
     { name: "Android wa Yume wo Miru ka?", img: "ANGMMS67.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2025"] } },
     { name: "Hikari no Uta", img: "ANGMMS68.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2025"] } },
+    { name: "BaBaBa Burning Love!", img: "ANGMMS69.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2026"] } },
+    { name: "Ai ga Ai no Mama de Iraremasu you ni", img: "ANGMMS70.jpg", opts: { group: ["angerme"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "Thank You! Crème Brûlée no Yuujou", img: "ANGMMS01.jpg", opts: { group: ["angerme"], include: ["bside"] } },
@@ -537,6 +543,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "Kimi Dake ja nai sa...friends", img: "ANGMDS01.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
     { name: "SHAKA SHAKA TO LOVE", img: "ANGMDS02.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
     { name: "SHAKA SHAKA #2 LOVE Colorful Life Hen", img: "ANGMDS03.jpg", opts: { group: ["angerme"], include: ["digitalsong"] } },
+    { name: "Oinai sa, Ise", img: "ANGMDS04.jpg", opts: { group: ["angerme"], include: ["digitalsong"], year: ["2026"] } },
 
     //Album
 
@@ -651,6 +658,7 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "Fiesta! Fiesta!", img: "JCJCDS01.jpg", opts: { group: ["juice"], include: ["digitalsong", "album"] } },
+    { name: "Karei Naru Revenger", img: "JCJCDS02.jpg", opts: { group: ["juice"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -688,6 +696,13 @@ dataSet[dataSetVersion].characterData = [
     { name: "G.O.A.T.", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
     { name: "Ame no Naka no Kuchibue", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
     { name: "Platonic Planet (Ultimate Juice Ver.)", img: "JCJCA03.jpg", opts: { group: ["juice"], include: ["album"] } },
+
+    // 2026
+    { name: "Kurakura☆Climax", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album", "digitalsong"], year: ["2026"] } },
+    { name: "Ketsuron Kara Itte Choudai", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
+    { name: "Amaen na", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album", "digitalsong"], year: ["2026"] } },
+    { name: "BLOODY BULLET", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
+    { name: "Girameki na!", img: "JCJCEP.jpg", opts: { group: ["juice"], include: ["album"], year: ["2026"] } },
 
     //Best Album Songs
     { name: "Bon Voyage ~Omoi no Kiseki~", img: "JCJCBA01.jpg", opts: { group: ["juice"], include: ["album"] } },
@@ -736,6 +751,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Kodou OK?", img: "TBKFTRMS33.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2024"] } },
     { name: "My Days for You", img: "TBKFTRMS34.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2025"] } },
     { name: "Kanashimi ga Tomaranai", img: "TBKFTRMS35.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2025"] } },
+    { name: "FireWorks", img: "TBKFTRMS36.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2026"] } },
+    { name: "Mappira da Tteba!", img: "TBKFTRMS37.jpg", opts: { group: ["tsubaki"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "Mou Saikou!", img: "TBKFTRMS13.jpg", opts: { group: ["tsubaki"], include: ["bside"] } },
@@ -747,6 +764,8 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "Secret Summer", img: "TBKFTRDS01.jpg", opts: { group: ["tsubaki"], include: ["digitalsong"], year: ["2025"] } },
+    { name: "Jun'ai Crusher", img: "TBKFTRDS02.jpg", opts: { group: ["tsubaki"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "Ai = Un + En + On", img: "TBKFTRDS03.jpg", opts: { group: ["tsubaki"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -798,6 +817,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Hooke no Housoku", img: "BYNDSMS13.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2024"] } },
     { name: "Do-Did-Done", img: "BYNDSMS14.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2025"] } },
     { name: "Aa Kimi ni Tensei", img: "BYNDSMS15.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2025"] } },
+    { name: "Shoushisenban", img: "BYNDSMS16.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2026"] } },
+    { name: "Shouri no Sentaku", img: "BYNDSMS17.jpg", opts: { group: ["beyond"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "GIRL ZONE", img: "BYNDSMS01.jpg", opts: { group: ["beyond"], include: ["bside"] } },
@@ -814,6 +835,9 @@ dataSet[dataSetVersion].characterData = [
 
     //Digital songs
     { name: "Furefure Everyday", img: "BYNDSDS01.jpg", opts: { group: ["beyond"], include: ["digitalsong", "album"] } },
+    { name: "Ai ni Ikou (BEYOOOOONDS Ver.)", img: "BYNDSDS02.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "High! Tension", img: "BYNDSDS03.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
+    { name: "SaiKOO DE DANCE (BEYO Ver.)", img: "BYNDSDS04.jpg", opts: { group: ["beyond"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -866,6 +890,8 @@ dataSet[dataSetVersion].characterData = [
     { name: "Tomodachi Tentaizu", img: "OCNMMS10.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2024"] } },
     { name: "Onna no Aiso wa Buki ja nai", img: "OCNMMS11.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2025"] } },
     { name: "Gakkou de wa Oshiete Kurenai Koto", img: "OCNMMS12.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2025"] } },
+    { name: "Dantotsu de Aishite", img: "OCNMMS13.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2026"] } },
+    { name: "Mata, Anata ni Koikogarete Irun da", img: "OCNMMS14.jpg", opts: { group: ["ocha"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "Date Zen'ya Kyousoukyoku", img: "OCNMMS01.jpg", opts: { group: ["ocha"], include: ["bside"] } },
@@ -875,9 +901,11 @@ dataSet[dataSetVersion].characterData = [
     { name: "Uttoushi!", img: "OCNMMS10.jpg", opts: { group: ["ocha"], include: ["bside"], year: ["2024"] } },
     { name: "Wakatteruttsu no!", img: "OCNMMS11.jpg", opts: { group: ["ocha"], include: ["bside"], year: ["2025"] } },
     { name: "Damatte Tsuite Koi!", img: "OCNMMS12.jpg", opts: { group: ["ocha"], include: ["bside"], year: ["2025"] } },
+    { name: "Souteinai!", img: "OCNMMS14.jpg", opts: { group: ["ocha"], include: ["bside"], year: ["2026"] } },
 
     //Digital songs
     { name: "Ramen Daisuki Koizumi-san no Uta", img: "OCNMDS01.jpg", opts: { group: ["ocha"], include: ["digitalsong"] } },
+    { name: "Liar Liner", img: "OCNMDS02.jpg", opts: { group: ["ocha"], include: ["digitalsong"], year: ["2026"] } },
 
     //Albums
 
@@ -901,6 +929,10 @@ dataSet[dataSetVersion].characterData = [
     { name: "Ubu to Zuru", img: "RSCNCMS02.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2025"] } },
     { name: "Natsu no Inazuma", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2025"] } },
     { name: "Gao Gao Gao", img: "RSCNCMS04.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2025"] } },
+    { name: "Misery ~Ai no Tenbin~", img: "RSCNCMS05.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "Nantoka Naru Desho", img: "RSCNCMS06.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "Datte Daikyou jan☆", img: "RSCNCMS07.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
+    { name: "Najirarettatte Nakenai Aisaretatte Nakenai", img: "RSCNCMS08.jpg", opts: { group: ["rosy"], include: ["aside"], year: ["2026"] } },
 
     //B Sides
     { name: "CHO Chokotto Rock'n'Roll", img: "RSCNCMS01.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2025"] } },
@@ -909,6 +941,12 @@ dataSet[dataSetVersion].characterData = [
     { name: "Bara Yori Utsukushii Jinsei", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2025"] } },
     { name: "Daisuki Dakedo Tsukiaenai", img: "RSCNCMS03.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2025"] } },
     { name: "Onna de Chikyuu wa Mawatteru", img: "RSCNCMS04.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2025"] } },
+    { name: "Kinenbi Miman", img: "RSCNCMS05.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+    { name: "Barairo Anthology", img: "RSCNCMS06.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+    { name: "Pi-Pi-Pit-a-pat!", img: "RSCNCMS07.jpg", opts: { group: ["rosy"], include: ["bside"], year: ["2026"] } },
+
+    //Digital songs
+    { name: "Batter's Box wa Doko?", img: "RSCNCDS01.jpg", opts: { group: ["rosy"], include: ["digitalsong"], year: ["2026"] } },
 
     /* °C-ute */
 
