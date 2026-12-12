@@ -100,16 +100,15 @@ dataSet[dataSetVersion].characterData = [
     { name: "Aoi Sakamoto", img: "ANGM11.jpg", color: "#572A7B", opts: { group: ["angerme"] } }, //purple
 
     { name: "Nonaka Miki", img: "MNMSM2601.jpg", color: "#572A7B", opts: { group: ["momusu"] } }, // purple
-    { name: "Oda Sakura", img: "MNMSM2602.jpg", color: "#B57EDC", opts: { group: ["momusu"] } }, // lavender
-    { name: "Okamura Homare", img: "MNMSM2603.jpg", color: "#FFE433", opts: { group: ["momusu"] } }, // daisy
-    { name: "Yamazaki Mei", img: "MNMSM2604.jpg", color: "#0000FF", opts: { group: ["momusu"] } }, // blue
-    { name: "Sakurai Rio", img: "MNMSM2605.jpg", color: "#EECBAD", opts: { group: ["momusu"] } }, // milk tea
-    { name: "Inoue Haruka", img: "MNMSM2606.jpg", color: "#02CCBD", opts: { group: ["momusu"] } }, // mint green
-    { name: "Yumigeta Ako", img: "MNMSM2607.jpg", color: "#DC0026", opts: { group: ["momusu"] } },  // pure red
-    { name: "Sugihara Meisa", img: "MNMSM2608.jpg", color: "#66CCFF", opts: { group: ["momusu"] } }, // light blue
-    { name: "Yasuda Miyu", img: "MNMSM2609.jpg", color: "#009900", opts: { group: ["momusu"] } }, // green
-    { name: "Suzuki Moa", img: "MNMSM2610.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
-    { name: "Ishikawa Hanano", img: "MNMSM2611.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
+    { name: "Okamura Homare", img: "MNMSM2602.jpg", color: "#FFE433", opts: { group: ["momusu"] } }, // daisy
+    { name: "Yamazaki Mei", img: "MNMSM2603.jpg", color: "#0000FF", opts: { group: ["momusu"] } }, // blue
+    { name: "Sakurai Rio", img: "MNMSM2604.jpg", color: "#EECBAD", opts: { group: ["momusu"] } }, // milk tea
+    { name: "Inoue Haruka", img: "MNMSM2605.jpg", color: "#02CCBD", opts: { group: ["momusu"] } }, // mint green
+    { name: "Yumigeta Ako", img: "MNMSM2606.jpg", color: "#DC0026", opts: { group: ["momusu"] } },  // pure red
+    { name: "Sugihara Meisa", img: "MNMSM2607.jpg", color: "#66CCFF", opts: { group: ["momusu"] } }, // light blue
+    { name: "Yasuda Miyu", img: "MNMSM2608.jpg", color: "#009900", opts: { group: ["momusu"] } }, // green
+    { name: "Suzuki Moa", img: "MNMSM2609.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
+    { name: "Ishikawa Hanano", img: "MNMSM2610.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
 
     //{ name: "Yoshida Hikari", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
     { name: "Hattori Rua", img: "KSS02.jpg", color: "", opts: { group: ["kss"] } },
@@ -201,6 +200,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "Yokoyama Reina", img: "MNMSMOG38.jpg", color: "#F9C926", opts: { group: ["momusuog"] } }, // golden yellow
     { name: "Morito Chisaki", img: "MNMSMOG39.jpg", color: "#FFFFFF", opts: { group: ["country", "momusuog"] } }, // white
     { name: "Kitagawa Rio", img: "MNMSMOG40.jpg", color: "#00BBFF", opts: { group: ["momusuog"] } }, // sea blue
+    { name: "Oda Sakura", img: "MNMSMOG41.jpg", color: "#B57EDC", opts: { group: ["momusuog"] } }, // lavender
 
     { name: "Wada Ayaka", img: "ANGMOG01.jpg", color: "#FF3300", opts: { group: ["angermeog"] } }, // red
     { name: "Maeda Yuuka", img: "ANGMOG02.jpg", color: "#FF90CF", opts: { group: ["angermeog"] } }, // pink

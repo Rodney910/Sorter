@@ -102,16 +102,15 @@ dataSet[dataSetVersion].characterData = [
     { name: "坂本葵花", img: "ANGM11.jpg", color: "#572A7B", opts: { group: ["angerme"] } }, //purple
 
     { name: "野中美希", img: "MNMSM2601.jpg", color: "#572A7B", opts: { group: ["momusu"] } }, // purple
-    { name: "小田さくら", img: "MNMSM2602.jpg", color: "#B57EDC", opts: { group: ["momusu"] } }, // lavender
-    { name: "岡村ほまれ", img: "MNMSM2603.jpg", color: "#FFE433", opts: { group: ["momusu"] } }, // daisy
-    { name: "山﨑愛生", img: "MNMSM2604.jpg", color: "#0000FF", opts: { group: ["momusu"] } }, // blue
-    { name: "櫻井梨央", img: "MNMSM2605.jpg", color: "#EECBAD", opts: { group: ["momusu"] } }, // milk tea
-    { name: "井上春華", img: "MNMSM2606.jpg", color: "#02CCBD", opts: { group: ["momusu"] } }, // mint green
-    { name: "弓桁朱琴", img: "MNMSM2607.jpg", color: "#DC0026", opts: { group: ["momusu"] } },  // pure red
-    { name: "杉原明紗", img: "MNMSM2608.jpg", color: "#66CCFF", opts: { group: ["momusu"] } }, // light blue
-    { name: "安田美結", img: "MNMSM2609.jpg", color: "#009900", opts: { group: ["momusu"] } }, // green
-    { name: "鈴木もあ", img: "MNMSM2610.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
-    { name: "石川華望", img: "MNMSM2611.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
+    { name: "岡村ほまれ", img: "MNMSM2602.jpg", color: "#FFE433", opts: { group: ["momusu"] } }, // daisy
+    { name: "山﨑愛生", img: "MNMSM2603.jpg", color: "#0000FF", opts: { group: ["momusu"] } }, // blue
+    { name: "櫻井梨央", img: "MNMSM2604.jpg", color: "#EECBAD", opts: { group: ["momusu"] } }, // milk tea
+    { name: "井上春華", img: "MNMSM2605.jpg", color: "#02CCBD", opts: { group: ["momusu"] } }, // mint green
+    { name: "弓桁朱琴", img: "MNMSM2606.jpg", color: "#DC0026", opts: { group: ["momusu"] } },  // pure red
+    { name: "杉原明紗", img: "MNMSM2607.jpg", color: "#66CCFF", opts: { group: ["momusu"] } }, // light blue
+    { name: "安田美結", img: "MNMSM2608.jpg", color: "#009900", opts: { group: ["momusu"] } }, // green
+    { name: "鈴木もあ", img: "MNMSM2609.jpg", color: "#FF33A3", opts: { group: ["momusu"] } }, // hot pink
+    { name: "石川華望", img: "MNMSM2610.jpg", color: "#FF8C00", opts: { group: ["momusu"] } }, // orange
 
     //{ name: "吉田光里", img: "KSS01.jpg", color: "", opts: { group: ["kss"] } },
     { name: "服部琉愛", img: "KSS02.jpg", color: "", opts: { group: ["kss"] } },
@@ -203,6 +202,7 @@ dataSet[dataSetVersion].characterData = [
     { name: "横山玲奈", img: "MNMSMOG38.jpg", color: "#F9C926", opts: { group: ["momusuog"] } }, // golden yellow
     { name: "森戸知沙希", img: "MNMSMOG39.jpg", color: "#FFFFFF", opts: { group: ["country", "momusuog"] } }, // white
     { name: "北川莉央", img: "MNMSMOG40.jpg", color: "#00BBFF", opts: { group: ["momusuog"] } }, // sea blue
+    { name: "小田さくら", img: "MNMSMOG41.jpg", color: "#B57EDC", opts: { group: ["momusuog"] } }, // lavender
 
     { name: "和田彩花", img: "ANGMOG01.jpg", color: "#FF3300", opts: { group: ["angermeog"] } }, // red
     { name: "前田憂佳", img: "ANGMOG02.jpg", color: "#FF90CF", opts: { group: ["angermeog"] } }, // pink
